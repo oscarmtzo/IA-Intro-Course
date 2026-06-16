@@ -1,0 +1,10 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.DS_Store
+.vscode
+.venv
+/twitter-roberta
+/TrOCR-LaTeX
+/test_features.gz
+/test_labels.gz
+/train_features.gz
+/train_labels.gz
